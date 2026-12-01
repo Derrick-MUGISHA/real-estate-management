@@ -41,7 +41,7 @@
     "leaflet-geosearch": "^3.7.0",
     "ngx-markdown": "^19.1.1",
     "rxjs": "^7.5.0",
-    "swiper": "^11.0.4",
+    "swiper": "^12.1.2",
     "tailwindcss": "^4.1.6",
     "tslib": "^2.3.1",
     "zone.js": "^0.15.0"

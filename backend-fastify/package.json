@@ -20,7 +20,7 @@
     "@fastify/busboy": "^2.1.1",
     "@fastify/cors": "^8.5.0 ",
     "@fastify/jwt": "^8.0.0",
-    "@fastify/multipart": "^8.3.0",
+    "@fastify/multipart": "^8.3.1",
     "@fastify/static": "^11.0.0",
     "@fastify/swagger": "^7.6.1 ",
     "@fastify/websocket": "^10.0.1",
